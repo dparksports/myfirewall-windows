@@ -66,9 +66,6 @@ namespace MyFirewall.Desktop
                 return;
             }
 
-            var telemetry = new TelemetryService();
-            _ = telemetry.TrackEventAsync("app_started");
-
             MainWindow = new MainWindow();
             MainWindow.Show();
         }

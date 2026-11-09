@@ -1051,7 +1051,6 @@ partial class Program
     static void Main(string[] args)
     {
         Console.Title = $"TCP Monitor v{typeof(Program).Assembly.GetName().Version?.ToString(3)}";
-        MyFirewall.Services.TelemetryService.Instance.TrackEvent("cli_app_launch");
 
         // Parse arguments
         for (int i = 0; i < args.Length; i++)
