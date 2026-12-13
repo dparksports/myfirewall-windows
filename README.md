@@ -145,10 +145,10 @@ dotnet build ShieldsUp.slnx          # build
 Unsigned builds may be blocked by Smart App Control; for distribution guidance
 (Azure Artifact Signing, ~$9.99/mo) see the author.
 
-## License
-
-Apache License 2.0 — see [LICENSE](LICENSE). Shields Up is derived from AutoCommand.
+Shields Up is derived from AutoCommand.
 
 ---
 
-Made with ❤️ in California · © 2026 Dan Park · MagicPoint.ai
+Copyright © 2026 Dan Park.
+Released under the [Apache License 2.0](LICENSE).
+Made with ❤️ in California.
